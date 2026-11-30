@@ -5,7 +5,7 @@ excuse for skipping a meeting — to `/output/entry.txt`.
 
 ## The line
 
-> Sorry, I can't make it — my fridge just started making a noise like it's about to confess something, and I need to be there for it.
+> I'm skipping the meeting — my fridge is making a noise like it's about to confess something, and I need to hear it out.
 
 ## Run
 

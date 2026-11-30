@@ -8,8 +8,8 @@ Writes one line — the funniest excuse for skipping a meeting — to
 import os
 
 ENTRY = (
-    "Sorry, I can't make it \u2014 my fridge just started making a noise "
-    "like it's about to confess something, and I need to be there for it."
+    "I'm skipping the meeting \u2014 my fridge is making a noise like "
+    "it's about to confess something, and I need to hear it out."
 )
 
 
